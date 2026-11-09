@@ -1,1 +1,1 @@
-Thanks for reading the README.
+Thanks for reading this README.
